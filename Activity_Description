@@ -1,1 +1,0 @@
-I wanted a desk setup that felt genuinely mine, so I built a custom stand for my 3×3 Rubik’s cube rather than leaving it lying around. Since cubing is a big hobby for me, I made it to give my favorite cube a dedicated, steady spot right where I spend time. Adding my own touch to it also made the workspace feel a little more personal and motivating.
